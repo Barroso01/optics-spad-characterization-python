@@ -1,0 +1,11 @@
+# Virtual environments
+.venv-spad-characterization/
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
